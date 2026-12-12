@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you refer to the FOYU API description, please cite it as below."
+title: "FOYU API (OpenAPI 3.1)"
+version: "0.1.0"
+date-released: "2026-12-12"
+abstract: "The FOYU API for shoppers, merchants, partners, developers and agents, described in OpenAPI 3.1."
+authors:
+  - name: "FOYU"
+    website: "https://foyu.ai"
+repository-code: "https://github.com/FOYUAgenticCommerceStack/foyu-openapi"
+url: "https://foyu.ai/docs/api"
+license: Apache-2.0
+keywords: [agentic commerce, OpenAPI, REST API, AI agents]

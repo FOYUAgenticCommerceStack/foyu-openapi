@@ -1,0 +1,9 @@
+{
+  "name": "foyu-openapi",
+  "private": true,
+  "description": "The FOYU API described in OpenAPI 3.1.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": { "sync": "node scripts/sync.mjs", "test": "node scripts/check.mjs" },
+  "devDependencies": { "@readme/openapi-parser": "^4.1.0" }
+}

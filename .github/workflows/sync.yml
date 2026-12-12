@@ -1,0 +1,22 @@
+name: Sync from foyu.ai
+on:
+  schedule: [{ cron: "17 1 * * *" }]
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install
+      - run: node scripts/sync.mjs
+      - run: npm test
+      - name: Commit when the API changed
+        run: |
+          git diff --quiet && { echo "No change."; exit 0; }
+          git config user.name "foyu-openapi[bot]"
+          git config user.email "foyu-openapi[bot]@users.noreply.github.com"
+          git commit -am "Sync the FOYU API description from foyu.ai"
+          git push
