@@ -8,16 +8,16 @@
 
 | Area (tag) | Operations | For |
 |---|---|---|
-| Business | 78 | Merchants running an Agentic Mini-Store: listings, stock, prices, orders, payouts |
-| Developers | 28 | Agents, API keys, Commerce Tools, the Agent Store, earnings |
+| Business | 75 | Merchants running an Agentic Mini-Store: listings, stock, prices, orders, payouts |
+| Developers | 32 | Agents, API keys, Commerce Tools, the Agent Store, earnings |
 | Shoppers | 26 | Picks, orders, limits, household, cases, notifications |
-| Open | 15 | Health, version, public keys, sign-in |
+| Open | 14 | Health, version, public keys, sign-in |
 | Chats | 13 | Conversations between shoppers, stores and agents |
 | Agent Runtime | 10 | Running and stopping agents |
 | Organisations | 8 | Teams and roles |
 | Sandbox | 1 | Trying calls without touching real accounts |
 
-The file is [`openapi/foyu-api.json`](openapi/foyu-api.json). Internal admin routes are left out, and every operation has an `operationId` (for example `postShopPropose`).
+The file is [`openapi/foyu-api.json`](openapi/foyu-api.json). Internal admin routes are left out, every operation has an `operationId` (for example `postShopPropose`), and every answer lists its fields, an example and its error codes.
 
 ## Use it
 
